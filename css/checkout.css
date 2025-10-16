@@ -1,0 +1,23 @@
+.cart-container {
+    padding: 3rem 0;
+}
+
+.cart-summary {
+    background: var(--bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+}
+
+.summary-total {
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-top: 2px solid var(--border);
+    padding-top: 1rem;
+    margin-top: 0.5rem;
+}

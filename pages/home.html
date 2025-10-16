@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetecStore - Home</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo" onclick="window.location.href='home.html'">SetecStore</div>
+                <div class="nav-links">
+                    <a href="home.html">Home</a>
+                    <a href="cart.html">Cart</a>
+                    <button class="icon-btn" onclick="window.location.href='cart.html'">
+                        🛒
+                        <span class="badge" id="cartBadge">0</span>
+                    </button>
+                    <button class="icon-btn" id="authBtn" onclick="window.location.href='auth.html'">👤</button>
+                </div>
+                <button class="mobile-menu icon-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Discover Your Style</h1>
+                <p>Premium fashion and home accessories for modern living</p>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="container">
+                <div class="search-bar">
+                    <input type="text" class="search-input" placeholder="Search products..." id="searchInput">
+                    <select class="category-filter" id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="accessories">Accessories</option>
+                        <option value="home">Home Decor</option>
+                    </select>
+                    <button class="btn btn-primary" onclick="searchProducts()">Search</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <!-- <img src="/assests/images/7db3d283-f1c0-4b51-8470-74004dd15a8e.png" alt="Test" style="width:200px"> -->
+
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/home.js"></script>
+</body>
+</html>

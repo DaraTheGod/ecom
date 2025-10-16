@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenZ Vibes Shop - B2C E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">GenZ Vibes</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <input type="text" placeholder="Search vibes..." class="search-bar">
+                <div class="cart-icon" onclick="toggleCart()">
+                    🛒 <span id="cart-count">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Catch the Wave of Fresh Vibes</h1>
+            <p>Shop trendy gear that's all about that GenZ energy 🌟</p>
+            <button class="cta-btn" onclick="scrollToSection('#products')">Shop Now</button>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Our Lit Collection</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be dynamically added here via JS -->
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We're a squad of GenZ creators dropping the freshest e-com vibes. No cap, just straight fire products for your daily glow-up.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Hit Us Up</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button onclick="toggleCart()">Close</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items here -->
+        </div>
+        <div class="cart-total">
+            Total: $<span id="cart-total">0.00</span>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Checkout</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 GenZ Vibes. All rights reserved. Stay lit! 🔥</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub - Fashion & Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo" onclick="app.showPage('home')">StyleHub</div>
+                <div class="nav-links">
+                    <a href="#" onclick="app.showPage('home')">Home</a>
+                    <a href="#" onclick="app.showPage('products')">Shop</a>
+                    <button class="icon-btn" onclick="app.showCart()">
+                        🛒
+                        <span class="badge" id="cartBadge">0</span>
+                    </button>
+                    <button class="icon-btn" onclick="app.showAuth()" id="authBtn">👤</button>
+                </div>
+                <button class="mobile-menu icon-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- Home Page -->
+        <div id="homePage">
+            <section class="hero">
+                <div class="container">
+                    <h1>Discover Your Style</h1>
+                    <p>Premium fashion and home accessories for modern living</p>
+                </div>
+            </section>
+
+            <section class="search-section">
+                <div class="container">
+                    <div class="search-bar">
+                        <input type="text" class="search-input" placeholder="Search products..." id="searchInput">
+                        <select class="category-filter" id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="clothing">Clothing</option>
+                            <option value="accessories">Accessories</option>
+                            <option value="home">Home Decor</option>
+                        </select>
+                        <button class="btn btn-primary" onclick="app.searchProducts()">Search</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="products-section">
+                <div class="container">
+                    <h2 class="section-title">Featured Products</h2>
+                    <div class="products-grid" id="productsGrid"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="app.closeModal('productModal')">×</button>
+            <div class="product-detail" id="productDetail"></div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="app.closeModal('cartModal')">×</button>
+            <div class="cart-container" id="cartContainer"></div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="app.closeModal('authModal')">×</button>
+            <div class="auth-container" id="authContainer"></div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="modal" id="profileModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="app.closeModal('profileModal')">×</button>
+            <div class="profile-container" id="profileContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetecStore - Checkout</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo" onclick="window.location.href='home.html'">SetecStore</div>
+                <div class="nav-links">
+                    <a href="home.html">Home</a>
+                    <a href="cart.html">Cart</a>
+                    <button class="icon-btn" onclick="window.location.href='cart.html'">
+                        🛒
+                        <span class="badge" id="cartBadge">0</span>
+                    </button>
+                    <button class="icon-btn" id="authBtn" onclick="window.location.href='auth.html'">👤</button>
+                </div>
+                <button class="mobile-menu icon-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cart-container">
+            <div class="container">
+                <div id="cartContainer"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/checkout.js"></script>
+</body>
+</html>
